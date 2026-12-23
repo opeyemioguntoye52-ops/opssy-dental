@@ -1,0 +1,6 @@
+{
+  "name": "opssy dental & skins",
+  "description": "Dental and skin aesthetics clinic in Victoria Island, Lekki Phase 1, and Ikeja GRA, Lagos. Transparent treatments, specialist profiles, patient preparation guide, and appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
